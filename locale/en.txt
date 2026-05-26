@@ -1,0 +1,39 @@
+#: locale=en
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Boat House with Office version
+
+## Skin
+
+### Tooltip
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4.toolTip = Fullscreen
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4_mobile.toolTip = Fullscreen
+
+## Media
+
+### Title
+panorama_690E6180_64D2_83E1_41D2_5CAB4B4EE0E4.label = Corridor 5
+panorama_6953CFB4_64D2_9F21_41C9_FE4B869CA69C.label = Corridor 4
+panorama_69648F54_64D7_FF61_41C4_8E650CC15620.label = Bathroom 3
+panorama_6964979E_64D6_8FE0_41D0_4B9C438DBDC9.label = Bedroom 1
+panorama_696BB5C0_64D5_8361_41C6_934573CC83CE.label = Bedroom 2
+panorama_696F02B4_64D6_8121_41AC_122962A601BC.label = Corridor 6
+panorama_69798954_64D3_8361_41C7_902273F5E54F.label = Bedroom 4
+panorama_698075E0_64D7_8321_41D5_974609CA4790.label = Deck View 1
+panorama_6991722B_64D5_8120_41D8_9092336638E7.label = Living Room 1
+panorama_69A18A74_64DD_8121_41D4_8C848CFB5B13.label = Bathroom 2
+panorama_69A3F9B3_64DF_8327_41C8_5CE153287125.label = Corridor 2
+panorama_69A48F9E_64D6_BFE0_41CC_C7C15E1824B2.label = Veranda
+panorama_69A6AB3C_64D3_8721_41C1_40FFA7C58EF0.label = Corridor 1
+panorama_69ABCD14_64DE_80E1_41D0_CA9B9F321163.label = Corridor 3
+panorama_69BB9F78_64DE_9F21_41C3_B851D79EDAFD.label = Staircase 
+panorama_69E11637_64D5_812F_41D3_C27F0DAA64AA.label = Living Room 2
+panorama_74431086_6538_7678_41C0_4008E1BDBB02.label = Bedroom 3
+panorama_7582369D_6538_DB89_41C1_989108DC9864.label = Kitchen
+panorama_7585E5A1_6538_59B9_41B7_6AE51B39B74E.label = Office
+panorama_75E052FF_6538_5B89_41D1_C2154EDE4784.label = Deck View 2
+panorama_75E11ACC_653B_EB88_41D7_26B4A0A0D7C9.label = Bathroom 1
